@@ -22,35 +22,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[LeanIX (SAP)](https://www.leanix.net/)**  
-  Cloud-native enterprise architecture and application portfolio management platform focused on IT landscape visibility, cloud migration, and transformation roadmaps.
-
-- **[Ardoq](https://www.ardoq.com/)**  
-  Graph-native, collaborative EA platform with flexible metamodels, data-driven visualizations, and strong integrations for living architecture models.
-
-- **[Structurizr Cloud](https://structurizr.com/)**  
-  Hosted “models as code” service for the C4 model, enabling multiple architecture diagrams from a single DSL-defined model with rich interactive rendering.
-
-- **[IcePanel](https://icepanel.io/)**  
-  Collaborative C4-model platform for modeling software architecture visually while keeping diagrams synchronized with system reality.
-
-- **[Bizzdesign](https://bizzdesign.com/)**  
-  Enterprise architecture and transformation platform supporting ArchiMate, TOGAF, capability mapping, and governed change across business and IT.
-
-- **[MEGA HOPEX](https://www.mega.com/)**  
-  Comprehensive EA, GRC, and business process platform for large regulated enterprises with deep modeling, risk, and compliance capabilities.
-
-- **[ValueBlue (BlueDolphin)](https://www.valueblue.com/)**  
-  Collaborative enterprise architecture tool focused on business-IT alignment, capability modeling, and stakeholder engagement.
-
-- **[Sparx Systems Enterprise Architect](https://sparxsystems.com/)**  
-  Desktop and server modeling suite supporting UML, SysML, ArchiMate, BPMN, TOGAF, and extensive standards-based architecture work.
-
-- **[Software AG Alfabet](https://www.softwareag.com/)**  
-  IT portfolio and enterprise architecture management platform for strategic planning, application rationalization, and technology risk.
-
-- **[Orbus Infinity](https://www.orbussoftware.com/)**  
-  Enterprise architecture and strategy platform (formerly iServer) combining modeling, repository, and collaboration for transformation programs.
+| Platform | Description | Pricing | Free Tier / Limits |
+| --- | --- | --- | --- |
+| **[LeanIX (SAP)](https://www.leanix.net/)** | Cloud-native enterprise architecture and application portfolio management platform focused on IT landscape visibility, cloud migration, and transformation roadmaps. | Custom | None |
+| **[Ardoq](https://www.ardoq.com/)** | Graph-native, collaborative EA platform with flexible metamodels, data-driven visualizations, and strong integrations for living architecture models. | Custom | None |
+| **[Structurizr Cloud](https://structurizr.com/)** | Hosted “models as code” service for the C4 model, enabling multiple architecture diagrams from a single DSL-defined model with rich interactive rendering. | Paid | 1 workspace |
+| **[IcePanel](https://icepanel.io/)** | Collaborative C4-model platform for modeling software architecture visually while keeping diagrams synchronized with system reality. | Paid / Free Tier | 5 editors, 100 objects, 1 flow/diagram |
+| **[Bizzdesign](https://bizzdesign.com/)** | Enterprise architecture and transformation platform supporting ArchiMate, TOGAF, capability mapping, and governed change across business and IT. | Custom | None |
+| **[MEGA HOPEX](https://www.mega.com/)** | Comprehensive EA, GRC, and business process platform for large regulated enterprises with deep modeling, risk, and compliance capabilities. | Custom | None |
+| **[ValueBlue (BlueDolphin)](https://www.valueblue.com/)** | Collaborative enterprise architecture tool focused on business-IT alignment, capability modeling, and stakeholder engagement. | Custom | None |
+| **[Sparx Systems Enterprise Architect](https://sparxsystems.com/)** | Desktop and server modeling suite supporting UML, SysML, ArchiMate, BPMN, TOGAF, and extensive standards-based architecture work. | Paid licenses | Free Lite (read-only) |
+| **[Software AG Alfabet](https://www.softwareag.com/)** | IT portfolio and enterprise architecture management platform for strategic planning, application rationalization, and technology risk. | Custom | None |
+| **[Orbus Infinity](https://www.orbussoftware.com/)** | Enterprise architecture and strategy platform (formerly iServer) combining modeling, repository, and collaboration for transformation programs. | Custom | None |
 
 ## Open-Source GitHub Projects
 
