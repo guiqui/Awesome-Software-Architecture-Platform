@@ -2,7 +2,7 @@
 
 # Awesome-Software-Architecture-Platform
 
-## Top Software Architecture Platforms Ecosystem
+## 🏆 Top Software Architecture Platforms Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Enterprise Architecture Management, C4 Modeling, Application Portfolio & Digital Twin Visualization*  
@@ -16,13 +16,13 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
+## 📚 Table of Contents
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier / Limits | | Company Size (Est.) |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[IcePanel](https://icepanel.io/)** | Collaborative C4-model platform for modeling software architecture visually while keeping diagrams synchronized with system reality. | Paid / Free Tier | 5 editors, 100 objects, 1 flow/diagram | | <$5M |
 | **[Structurizr Cloud](https://structurizr.com/)** | Hosted “models as code” service for the C4 model, enabling multiple architecture diagrams from a single DSL-defined model with rich interactive rendering. | Paid | 1 workspace | | <$1M |
 
-## Open-Source GitHub Projects
+## 💻 Open-Source GitHub Projects
 
 - **[System Design Primer](https://github.com/donnemartin/system-design-primer)** [![GitHub stars](https://img.shields.io/github/stars/donnemartin/system-design-primer?style=social&color=white)](https://github.com/donnemartin/system-design-primer/stargazers)  
   Learn how to design large-scale systems.
@@ -95,7 +95,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: Combine **Structurizr / LikeC4** (architecture-as-code), **Archi** or **ArchiPulse** (ArchiMate), **The Essential Project** or **Turbo EA** (repository), **PlantUML / Mermaid** (documentation), and Git-based collaboration for a complete open-source software architecture platform stack.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -104,7 +104,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Enterprise architecture tools should align with organizational frameworks (TOGAF, ArchiMate, C4, etc.) and data governance needs.
