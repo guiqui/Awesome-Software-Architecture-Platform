@@ -1,2 +1,122 @@
 # Awesome-Software-Architecture-Platform
 
+# Top Software Architecture Platforms Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Enterprise Architecture Management, C4 Modeling, Application Portfolio & Digital Twin Visualization*  
+**Last updated: August 2026**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Software Architecture Platforms**. These tools help organizations model, visualize, govern, and evolve their enterprise and software architectures — covering application portfolio management, capability mapping, dependency analysis, C4/ArchiMate modeling, transformation planning, and living architecture repositories.
+
+**Examples** include LeanIX, Ardoq, Structurizr Cloud, IcePanel, Bizzdesign, MEGA HOPEX, ValueBlue, Enterprise Architect, Software AG Alfabet, and Orbus Infinity (the category leaders).
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, architecture-as-code, ArchiMate modeling, C4 diagram generation, and open EA repositories — ideal for architects, platform engineers, and teams building transparent, vendor-lock-in-free architecture practices.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[LeanIX (SAP)](https://www.leanix.net/)**  
+  Cloud-native enterprise architecture and application portfolio management platform focused on IT landscape visibility, cloud migration, and transformation roadmaps.
+
+- **[Ardoq](https://www.ardoq.com/)**  
+  Graph-native, collaborative EA platform with flexible metamodels, data-driven visualizations, and strong integrations for living architecture models.
+
+- **[Structurizr Cloud](https://structurizr.com/)**  
+  Hosted “models as code” service for the C4 model, enabling multiple architecture diagrams from a single DSL-defined model with rich interactive rendering.
+
+- **[IcePanel](https://icepanel.io/)**  
+  Collaborative C4-model platform for modeling software architecture visually while keeping diagrams synchronized with system reality.
+
+- **[Bizzdesign](https://bizzdesign.com/)**  
+  Enterprise architecture and transformation platform supporting ArchiMate, TOGAF, capability mapping, and governed change across business and IT.
+
+- **[MEGA HOPEX](https://www.mega.com/)**  
+  Comprehensive EA, GRC, and business process platform for large regulated enterprises with deep modeling, risk, and compliance capabilities.
+
+- **[ValueBlue (BlueDolphin)](https://www.valueblue.com/)**  
+  Collaborative enterprise architecture tool focused on business-IT alignment, capability modeling, and stakeholder engagement.
+
+- **[Sparx Systems Enterprise Architect](https://sparxsystems.com/)**  
+  Desktop and server modeling suite supporting UML, SysML, ArchiMate, BPMN, TOGAF, and extensive standards-based architecture work.
+
+- **[Software AG Alfabet](https://www.softwareag.com/)**  
+  IT portfolio and enterprise architecture management platform for strategic planning, application rationalization, and technology risk.
+
+- **[Orbus Infinity](https://www.orbussoftware.com/)**  
+  Enterprise architecture and strategy platform (formerly iServer) combining modeling, repository, and collaboration for transformation programs.
+
+## Open-Source GitHub Projects
+
+- **[Structurizr](https://github.com/structurizr/structurizr)**  
+  Original “models as code” tooling for the C4 model — define architecture in DSL and generate multiple consistent diagrams from a single source of truth.
+
+- **[Archi](https://www.archimatetool.com/)**  
+  Leading open-source ArchiMate modeling tool (Eclipse-based) supporting ArchiMate 3.x across all layers, with coArchi for Git-based collaboration.
+
+- **[LikeC4](https://github.com/likec4/likec4)**  
+  Modern architecture-as-code toolchain inspired by C4 and Structurizr; highly customizable DSL with live interactive diagrams, VS Code extension, and multi-format export.
+
+- **[The Essential Project](https://enterprise-architecture.org/)**  
+  Free open-source enterprise architecture repository and tool aligned with TOGAF, supporting capability, application, process, and technology modeling.
+
+- **[ArchiPulse](https://github.com/DisruptiveWorks/archipulse)**  
+  AI-native, self-hosted ArchiMate platform with relational storage, AOEF interoperability, and MCP support for AI agents to create and query models.
+
+- **[Turbo EA](https://www.turbo-ea.org/)**  
+  Open-source self-hosted enterprise architecture management platform with configurable metamodel, embedded BPMN, AI-assisted metadata, and MCP integration.
+
+- **[Bausteinsicht](https://github.com/docToolchain/Bausteinsicht)**  
+  Architecture-as-code tool with bidirectional synchronization between a text model and draw.io diagrams, plus export to Mermaid, Structurizr, and LikeC4.
+
+- **[PlantUML](https://github.com/plantuml/plantuml)**  
+  Text-based diagramming engine widely used for C4, UML, ArchiMate, and sequence diagrams with excellent CI/CD and documentation integration.
+
+- **[Mermaid](https://github.com/mermaid-js/mermaid)**  
+  Markdown-friendly diagrams-as-code library supporting flowcharts, C4, sequence, and architecture views that render directly in GitHub and docs.
+
+- **[Gaphor](https://github.com/gaphor/gaphor)**  
+  Open-source UML, SysML, RAAML, and C4 modeling tool with a clean desktop interface and Python extensibility.
+
+- **[Modelio](https://www.modelio.org/)**  
+  Open-source modeling environment supporting UML, BPMN, ArchiMate, and enterprise architecture standards with modular extensions.
+
+- **[draw.io / diagrams.net](https://github.com/jgraph/drawio)**  
+  Popular free diagramming tool with C4 and architecture templates, offline support, and deep integration into Confluence, Notion, and Git.
+
+### Additional Strong Open-Source Options
+
+- **C4-PlantUML** and other C4 extensions for PlantUML and Mermaid.
+- **jArchi** scripting and coArchi collaboration plugins for Archi.
+- **Architecture Decision Records (ADR)** tools and templates (adr-tools, log4brains).
+- **Code-to-architecture reverse-engineering** MCP servers and static analysis tools.
+- **AOEF / ArchiMate exchange** libraries and converters for tool interoperability.
+- Many community **metamodel**, **capability map**, and **digital-twin** visualization projects.
+
+**Frameworks for building custom systems**: Combine **Structurizr / LikeC4** (architecture-as-code), **Archi** or **ArchiPulse** (ArchiMate), **The Essential Project** or **Turbo EA** (repository), **PlantUML / Mermaid** (documentation), and Git-based collaboration for a complete open-source software architecture platform stack.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Enterprise architecture tools should align with organizational frameworks (TOGAF, ArchiMate, C4, etc.) and data governance needs.
+- Self-hosted open-source solutions require proper access control, model versioning, and backup practices.
+
+---
+
+**Made for enterprise architects, solution architects, platform engineers, and digital transformation teams.**  
+Let's make software architecture more open, collaborative, and maintainable.
