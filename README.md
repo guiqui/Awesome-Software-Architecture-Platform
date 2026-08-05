@@ -1,6 +1,6 @@
 # Awesome-Software-Architecture-Platform
 
-# Top Software Architecture Platforms Ecosystem
+## Top Software Architecture Platforms Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Enterprise Architecture Management, C4 Modeling, Application Portfolio & Digital Twin Visualization*  
