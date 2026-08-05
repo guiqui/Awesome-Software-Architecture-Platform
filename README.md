@@ -1,3 +1,5 @@
+![Banner](assets/banner.svg)
+
 # Awesome-Software-Architecture-Platform
 
 ## Top Software Architecture Platforms Ecosystem
