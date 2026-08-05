@@ -8,7 +8,7 @@
 *Focused on Enterprise Architecture Management, C4 Modeling, Application Portfolio & Digital Twin Visualization*  
 **Last updated: August 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Software Architecture Platforms**. These tools help organizations model, visualize, govern, and evolve their enterprise and software architectures — covering application portfolio management, capability mapping, dependency analysis, C4/ArchiMate modeling, transformation planning, and living architecture repositories.
+This curated awesome list repository tracks the best notable **SaaS platforms**, enterprise architecture tools, C4 modeling software, and **open-source projects** for **Software Architecture Platforms**. These tools help organizations model, visualize, govern, and evolve their enterprise and software architectures — covering application portfolio management, capability mapping, dependency analysis, C4/ArchiMate modeling, transformation planning, and living architecture repositories.
 
 **Examples** include LeanIX, Ardoq, Structurizr Cloud, IcePanel, Bizzdesign, MEGA HOPEX, ValueBlue, Enterprise Architect, Software AG Alfabet, and Orbus Infinity (the category leaders).
 
