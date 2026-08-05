@@ -37,41 +37,41 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Open-Source GitHub Projects
 
-- **[Structurizr](https://github.com/structurizr/structurizr)**  
+- **[Mermaid](https://github.com/mermaid-js/mermaid)** [![GitHub stars](https://img.shields.io/github/stars/mermaid-js/mermaid?style=social&color=white)](https://github.com/mermaid-js/mermaid/stargazers)  
+  Markdown-friendly diagrams-as-code library supporting flowcharts, C4, sequence, and architecture views that render directly in GitHub and docs.
+
+- **[PlantUML](https://github.com/plantuml/plantuml)** [![GitHub stars](https://img.shields.io/github/stars/plantuml/plantuml?style=social&color=white)](https://github.com/plantuml/plantuml/stargazers)  
+  Text-based diagramming engine widely used for C4, UML, ArchiMate, and sequence diagrams with excellent CI/CD and documentation integration.
+
+- **[draw.io / diagrams.net](https://github.com/jgraph/drawio)** [![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=social&color=white)](https://github.com/jgraph/drawio/stargazers)  
+  Popular free diagramming tool with C4 and architecture templates, offline support, and deep integration into Confluence, Notion, and Git.
+
+- **[LikeC4](https://github.com/likec4/likec4)** [![GitHub stars](https://img.shields.io/github/stars/likec4/likec4?style=social&color=white)](https://github.com/likec4/likec4/stargazers)  
+  Modern architecture-as-code toolchain inspired by C4 and Structurizr; highly customizable DSL with live interactive diagrams, VS Code extension, and multi-format export.
+
+- **[Gaphor](https://github.com/gaphor/gaphor)** [![GitHub stars](https://img.shields.io/github/stars/gaphor/gaphor?style=social&color=white)](https://github.com/gaphor/gaphor/stargazers)  
+  Open-source UML, SysML, RAAML, and C4 modeling tool with a clean desktop interface and Python extensibility.
+
+- **[Structurizr](https://github.com/structurizr/structurizr)** [![GitHub stars](https://img.shields.io/github/stars/structurizr/structurizr?style=social&color=white)](https://github.com/structurizr/structurizr/stargazers)  
   Original “models as code” tooling for the C4 model — define architecture in DSL and generate multiple consistent diagrams from a single source of truth.
+
+- **[Bausteinsicht](https://github.com/docToolchain/Bausteinsicht)** [![GitHub stars](https://img.shields.io/github/stars/docToolchain/Bausteinsicht?style=social&color=white)](https://github.com/docToolchain/Bausteinsicht/stargazers)  
+  Architecture-as-code tool with bidirectional synchronization between a text model and draw.io diagrams, plus export to Mermaid, Structurizr, and LikeC4.
+
+- **[ArchiPulse](https://github.com/DisruptiveWorks/archipulse)** [![GitHub stars](https://img.shields.io/github/stars/DisruptiveWorks/archipulse?style=social&color=white)](https://github.com/DisruptiveWorks/archipulse/stargazers)  
+  AI-native, self-hosted ArchiMate platform with relational storage, AOEF interoperability, and MCP support for AI agents to create and query models.
 
 - **[Archi](https://www.archimatetool.com/)**  
   Leading open-source ArchiMate modeling tool (Eclipse-based) supporting ArchiMate 3.x across all layers, with coArchi for Git-based collaboration.
 
-- **[LikeC4](https://github.com/likec4/likec4)**  
-  Modern architecture-as-code toolchain inspired by C4 and Structurizr; highly customizable DSL with live interactive diagrams, VS Code extension, and multi-format export.
-
 - **[The Essential Project](https://enterprise-architecture.org/)**  
   Free open-source enterprise architecture repository and tool aligned with TOGAF, supporting capability, application, process, and technology modeling.
-
-- **[ArchiPulse](https://github.com/DisruptiveWorks/archipulse)**  
-  AI-native, self-hosted ArchiMate platform with relational storage, AOEF interoperability, and MCP support for AI agents to create and query models.
 
 - **[Turbo EA](https://www.turbo-ea.org/)**  
   Open-source self-hosted enterprise architecture management platform with configurable metamodel, embedded BPMN, AI-assisted metadata, and MCP integration.
 
-- **[Bausteinsicht](https://github.com/docToolchain/Bausteinsicht)**  
-  Architecture-as-code tool with bidirectional synchronization between a text model and draw.io diagrams, plus export to Mermaid, Structurizr, and LikeC4.
-
-- **[PlantUML](https://github.com/plantuml/plantuml)**  
-  Text-based diagramming engine widely used for C4, UML, ArchiMate, and sequence diagrams with excellent CI/CD and documentation integration.
-
-- **[Mermaid](https://github.com/mermaid-js/mermaid)**  
-  Markdown-friendly diagrams-as-code library supporting flowcharts, C4, sequence, and architecture views that render directly in GitHub and docs.
-
-- **[Gaphor](https://github.com/gaphor/gaphor)**  
-  Open-source UML, SysML, RAAML, and C4 modeling tool with a clean desktop interface and Python extensibility.
-
 - **[Modelio](https://www.modelio.org/)**  
   Open-source modeling environment supporting UML, BPMN, ArchiMate, and enterprise architecture standards with modular extensions.
-
-- **[draw.io / diagrams.net](https://github.com/jgraph/drawio)**  
-  Popular free diagramming tool with C4 and architecture templates, offline support, and deep integration into Confluence, Notion, and Git.
 
 ### Additional Strong Open-Source Options
 
