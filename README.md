@@ -37,8 +37,14 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Open-Source GitHub Projects
 
+- **[System Design Primer](https://github.com/donnemartin/system-design-primer)** [![GitHub stars](https://img.shields.io/github/stars/donnemartin/system-design-primer?style=social&color=white)](https://github.com/donnemartin/system-design-primer/stargazers)  
+  Learn how to design large-scale systems.
+
 - **[Mermaid](https://github.com/mermaid-js/mermaid)** [![GitHub stars](https://img.shields.io/github/stars/mermaid-js/mermaid?style=social&color=white)](https://github.com/mermaid-js/mermaid/stargazers)  
   Markdown-friendly diagrams-as-code library supporting flowcharts, C4, sequence, and architecture views that render directly in GitHub and docs.
+
+- **[Backstage](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+  An open platform for building developer portals.
 
 - **[PlantUML](https://github.com/plantuml/plantuml)** [![GitHub stars](https://img.shields.io/github/stars/plantuml/plantuml?style=social&color=white)](https://github.com/plantuml/plantuml/stargazers)  
   Text-based diagramming engine widely used for C4, UML, ArchiMate, and sequence diagrams with excellent CI/CD and documentation integration.
@@ -51,6 +57,9 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 - **[Gaphor](https://github.com/gaphor/gaphor)** [![GitHub stars](https://img.shields.io/github/stars/gaphor/gaphor?style=social&color=white)](https://github.com/gaphor/gaphor/stargazers)  
   Open-source UML, SysML, RAAML, and C4 modeling tool with a clean desktop interface and Python extensibility.
+
+- **[C4-Builder](https://github.com/adrianvlupu/C4-Builder)** [![GitHub stars](https://img.shields.io/github/stars/adrianvlupu/C4-Builder?style=social&color=white)](https://github.com/adrianvlupu/C4-Builder/stargazers)  
+  A tool to compile and export C4-based diagrams.
 
 - **[Structurizr](https://github.com/structurizr/structurizr)** [![GitHub stars](https://img.shields.io/github/stars/structurizr/structurizr?style=social&color=white)](https://github.com/structurizr/structurizr/stargazers)  
   Original “models as code” tooling for the C4 model — define architecture in DSL and generate multiple consistent diagrams from a single source of truth.
