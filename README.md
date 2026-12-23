@@ -36,6 +36,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Sparx Systems Enterprise Architect](https://sparxsystems.com/)** | Desktop and server modeling suite supporting UML, SysML, ArchiMate, BPMN, TOGAF, and extensive standards-based architecture work. | Paid licenses | Free Lite (read-only) | $20M+ |
 | **[ValueBlue (BlueDolphin)](https://www.valueblue.com/)** | Collaborative enterprise architecture tool focused on business-IT alignment, capability modeling, and stakeholder engagement. | Custom | None | $10M+ |
 | **[IcePanel](https://icepanel.io/)** | Collaborative C4-model platform for modeling software architecture visually while keeping diagrams synchronized with system reality. | Paid / Free Tier | 5 editors, 100 objects, 1 flow/diagram | <$5M |
+| **[UXXU](https://uxxu.io/)** | Collaborative software architecture platform with visual C4 modelling, connected views and dependency analysis. | €22/seat/month or €220/seat/year | 1 user, up to 400 architecture items, unlimited projects and diagrams | Not disclosed |
 | **[Structurizr Cloud](https://structurizr.com/)** | Hosted “models as code” service for the C4 model, enabling multiple architecture diagrams from a single DSL-defined model with rich interactive rendering. | Paid | 1 workspace | <$1M |
 
 ## 💻 Open-Source GitHub Projects
